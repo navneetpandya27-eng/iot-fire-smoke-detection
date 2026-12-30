@@ -1,6 +1,11 @@
 # IoT Fire and Smoke Detection
 ESP32 (MicroPython) reads MQ-2, flame and DHT11 sensors, sounds a buzzer on fire or smoke, and sends live data over WiFi to a Python laptop dashboard.
 
+## Demo
+![Demo setup](IMG_20261230_120446.jpg)
+
+![Circuit](IMG_20261230_120429.jpg)
+
 ## Parts
 ESP32, MQ-2 sensor, flame sensor, DHT11, buzzer, breadboard
 
